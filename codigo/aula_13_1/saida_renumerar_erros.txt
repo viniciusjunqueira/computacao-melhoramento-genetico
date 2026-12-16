@@ -1,0 +1,9 @@
+pedigree:    6 linhas,    7 animais (com os pais)
+   pais que nao aparecem como animais:    1 (entram como fundadores)
+ERRO: registro repetido de BR-GO-2201 (descartado)
+ERRO: peso fora do intervalo em BR-RS-0310:  2600.0 kg (registro descartado)
+AVISO: BR-PR-0001 tem registro mas nao esta no pedigree (entra como fundador)
+ERRO: sexo invalido "X" em BR-PR-0001 (registro descartado)
+pesos:    6 registros validos em   2 rebanhos
+ERRO: BR-MG-0933 aparece como pai e como mae
+ERRO GRAVE: BR-GO-2201 e ancestral de si mesmo; renumeracao interrompida

@@ -1,0 +1,9 @@
+ordenados:   6 +   4 linhas, comparacoes:    16
+animal rebanho sexo peso idade | pai mae
+BR-GO-2045 SantaRita F 220 195 | BR-MG-1150 BR-SP-0087
+BR-GO-2201 SantaRita M 245 202 | BR-MG-1150 BR-MG-0933
+BR-MG-0933 SantaRita F 210 190 | BR-SP-0412 0
+BR-MG-1150 BoaVista M 260 210 | BR-SP-0412 BR-SP-0087
+BR-SP-0087 BoaVista F 230 198 | (nao esta no pedigree)
+BR-SP-0412 BoaVista M 250 205 | (nao esta no pedigree)
+juntos:   4 em uma passada,   4 comparacoes

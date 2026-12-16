@@ -1,0 +1,15 @@
+animais genotipados:   2000   SNPs:   5000   h2:  0.30   rebanhos:   20
+autovalores de G: maior    17.660   10.o    14.777   100.o  3.2711
+fracao acumulada da variancia nos primeiros k autovalores:
+   k =    10    0.080
+   k =    50    0.306
+   k =   100    0.402
+   k =   250    0.589
+   k =   500    0.767
+   k =  1000    0.928
+   k =  2000    1.000
+autovalores para explicar   90%   95%   98%   99% da variancia
+                            868  1136  1433  1607
+inversa exata:  correlacao (valor genetico predito, verdadeiro) =  0.726
+APY: nucleo   (nucleo/n)^3   correl. c/ exata   regressao   maior dif.   correl. c/ verdadeiro
+        400        0.0080           0.9580        1.005        12.48              0.696

@@ -154,3 +154,9 @@ Diferenças na última casa de números da ordem de 1E-16 entre compiladores sã
 ## Aula 12.2 (ligar com -llapack -lblas)
 - `g_e_a.f90` — resposta do exercício 12.1: rebanho simulado com genoma (5 cromossomos de 1 Morgan, meiose com recombinação de Haldane; pedigree e genoma em sequências aleatórias separadas), G × A: correlações, regressão e desvio de G por classe de A: `./g_e_a 500 5000` (troque o número de SNPs: 500, 50000).
 - `apy.f90` — autovalores de G (quantos explicam 90–99%), inversa exata de Gw = 0,95 G + 0,05 A × inversa APY com núcleo ao acaso; correlação e regressão com a solução exata e com o valor verdadeiro: `./apy 2000 5000 0.3 [núcleo] [tempo]`. A rodada com 4000 animais (≈ 12 s) fica fora do teste automático: `saida_apy_4000.txt`.
+- Resposta do exercício 12.2: `./apy 2000 5000 0.3 100` (200, 400): `saida_apy_100.txt`, `saida_apy_200.txt`, `saida_apy_400.txt`.
+
+## Aula 13.1
+- `renumerar.f90` — renumerador: códigos alfanuméricos → 1..n por tabela hash, pais que só aparecem como pais entram como fundadores, controle de qualidade dos registros (repetidos, peso fora do intervalo, sexo inválido, sexo dos pais), gerações por busca em profundidade (detecta animal ancestral de si mesmo), números por geração; escreve `pedigree_num.txt`, `pesos_num.txt`, `tabela_animais.txt`, `tabela_rebanhos.txt`: `./renumerar pedigree_bruto.txt pesos_brutos.txt` (com erros: `pedigree_erros.txt pesos_erros.txt`). Os arquivos numerados rodam no `modelo_animal` da Aula 5.3 (copie `pesos_num.txt` como `pesos.txt`).
+- `juntar.f90` — merge sort com contagem de comparações e junção de dois arquivos ordenados numa passada: `./juntar pesos_brutos.txt pedigree_bruto.txt`; custo com N códigos sorteados: `./juntar 100000`.
+- `comandos_unix.sh` — wc, sort, awk, cut, uniq, join e grep nos arquivos da Fazenda-Escola: `./comandos_unix.sh > saida_unix.txt`.

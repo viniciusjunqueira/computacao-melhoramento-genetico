@@ -2,3 +2,5 @@ g_e_a.f90 | 500 5000 | saida_g_e_a.txt
 g_e_a.f90 | 500 500 | saida_g_e_a_500snp.txt
 apy.f90 | 2000 5000 0.3 | saida_apy.txt
 apy.f90 | 2000 5000 0.3 200 | saida_apy_200.txt
+apy.f90 | 2000 5000 0.3 100 | saida_apy_100.txt
+apy.f90 | 2000 5000 0.3 400 | saida_apy_400.txt

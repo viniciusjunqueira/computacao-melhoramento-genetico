@@ -1,0 +1,4 @@
+renumerar.f90 | pedigree_bruto.txt pesos_brutos.txt | saida_renumerar.txt
+renumerar.f90 | pedigree_erros.txt pesos_erros.txt | saida_renumerar_erros.txt
+juntar.f90 | pesos_brutos.txt pedigree_bruto.txt | saida_juntar.txt
+juntar.f90 | 100000 | saida_juntar_100000.txt

@@ -1,0 +1,12 @@
+pedigree:    4 linhas,    6 animais (com os pais)
+   pais que nao aparecem como animais:    2 (entram como fundadores)
+pesos:    6 registros validos em   2 rebanhos
+geracoes:   3
+problemas encontrados:   0
+novo   codigo        geracao   pai   mae
+   1   BR-SP-0087         1     0     0
+   2   BR-SP-0412         1     0     0
+   3   BR-MG-1150         2     2     1
+   4   BR-MG-0933         2     2     0
+   5   BR-GO-2045         3     3     1
+   6   BR-GO-2201         3     3     4
