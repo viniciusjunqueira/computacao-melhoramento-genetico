@@ -1,0 +1,3 @@
+Media do rebanho 1:      246.6667
+Valor calculado a mao:   246.6667
+TESTE OK

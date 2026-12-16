@@ -1,0 +1,5 @@
+cadeia 1 da Aula 10.2: rodadas 20000   aquecimento 2000
+            media    desvio   autocorrelacao: lag 1   lag 10   lag 50   tamanho efetivo
+sa2      145.813   23.357             0.960    0.712    0.255         260.9
+se2      247.935   17.904             0.787    0.509    0.179         358.5
+h2         0.369    0.051             0.957    0.719    0.261         256.4

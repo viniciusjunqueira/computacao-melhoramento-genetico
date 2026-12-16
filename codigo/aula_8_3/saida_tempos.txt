@@ -1,0 +1,28 @@
+# gfortran -O2, 2026-12-15; tempos variam de maquina para maquina
+## ./gs_pcg 10000 tempo
+equacoes:    10100  (   100 rebanhos)
+registros:     9000
+nao nulos (matriz inteira):     71670
+Gauss-Seidel:    255 rodadas   cor(a, a verdadeiro) =  0.674
+   tempo:    0.109 s
+PCG:              41 rodadas   cor(a, a verdadeiro) =  0.674
+   tempo:    0.013 s
+montagem das MME:    0.021 s
+## ./gs_pcg 100000 tempo
+equacoes:   101000  (  1000 rebanhos)
+registros:    90000
+nao nulos (matriz inteira):    713582
+Gauss-Seidel:    451 rodadas   cor(a, a verdadeiro) =  0.608
+   tempo:    2.264 s
+PCG:              40 rodadas   cor(a, a verdadeiro) =  0.608
+   tempo:    0.115 s
+montagem das MME:    0.219 s
+## ./gs_pcg 1000000 tempo
+equacoes:  1010000  ( 10000 rebanhos)
+registros:   900000
+nao nulos (matriz inteira):   7137906
+Gauss-Seidel:    646 rodadas   cor(a, a verdadeiro) =  0.647
+   tempo:   32.129 s
+PCG:              41 rodadas   cor(a, a verdadeiro) =  0.647
+   tempo:    1.852 s
+montagem das MME:    3.285 s

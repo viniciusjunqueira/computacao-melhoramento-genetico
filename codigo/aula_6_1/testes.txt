@@ -1,0 +1,5 @@
+triplas.f90 | | saida_triplas.txt
+produto_ija.f90 | | saida_produto_ija.txt
+lista_ligada.f90 | | saida_lista_ligada.txt
+esparsidade.f90 | 1000 | saida_esparsidade_1000.txt
+esparsidade.f90 | 1000000 | saida_esparsidade_1000000.txt

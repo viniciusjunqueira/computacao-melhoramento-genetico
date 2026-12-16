@@ -1,0 +1,4 @@
+(a + b) + c =   1.0
+a + (b + c) =   0.0
+soma de 1/k, k = 1 ... 10^7, termos maiores primeiro:   15.40368
+soma de 1/k, k = 1 ... 10^7, termos menores primeiro:   16.68603

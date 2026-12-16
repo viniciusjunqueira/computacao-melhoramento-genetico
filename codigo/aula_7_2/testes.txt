@@ -1,0 +1,8 @@
+ldl.f90 | | saida_ldl.txt
+preenchimento.f90 | 5 ruim | saida_flecha_ruim.txt
+preenchimento.f90 | 5 boa | saida_flecha_boa.txt
+grau_minimo.f90 | | saida_grau_minimo.txt
+inversa_esparsa.f90 | | saida_inversa_esparsa.txt
+condicao.f90 | | saida_condicao.txt
+preenchimento.f90 | 6 ruim | saida_flecha6_ruim.txt
+preenchimento.f90 | 6 boa | saida_flecha6_boa.txt

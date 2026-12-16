@@ -1,0 +1,2 @@
+somas (devem ser iguais):    16000000.0    16000000.0
+percorrer por coluna foi mais rapido: T

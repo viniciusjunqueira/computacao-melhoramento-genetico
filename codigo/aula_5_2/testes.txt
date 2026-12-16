@@ -1,0 +1,4 @@
+ainv_etapa1.f90 | pedigree.txt | saida_etapa1.txt
+ainv_etapa2.f90 | pedigree.txt | saida_etapa2.txt
+ainv_etapa2.f90 | pedigree7.txt | saida_etapa2_animal7.txt
+ainv_etapa1.f90 | pedigree7.txt | saida_etapa1_animal7.txt

@@ -1,0 +1,8 @@
+elementos calculados: 26   triangulo inteiro: 36
+diagonal (esparsa):
+ 0.51203 0.54305 0.29049 0.27478 0.30601 0.29491 0.34580 0.35270
+diagonal (inversa cheia):
+ 0.51203 0.54305 0.29049 0.27478 0.30601 0.29491 0.34580 0.35270
+maior diferenca no padrao: 5.55E-17
+PEV dos animais (x 300):
+   87.15   82.43   91.80   88.47  103.74  105.81

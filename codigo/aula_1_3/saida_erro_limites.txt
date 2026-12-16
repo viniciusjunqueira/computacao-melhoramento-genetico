@@ -1,0 +1,3 @@
+At line 7 of file erro_limites.f90
+Fortran runtime error: Index '3' of dimension 1 of array 'n' above upper bound of 2
+

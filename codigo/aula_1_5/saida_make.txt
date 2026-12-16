@@ -1,0 +1,13 @@
+gfortran -O2 -Wall -c estatisticas.f90
+gfortran -O2 -Wall -c medias_modulo.f90
+gfortran -O2 -Wall -o medias estatisticas.o medias_modulo.o
+$ ./medias
+Rebanho   N   Media (kg)
+      1   3       246.67
+      2   3       225.00
+Sexo      N   Media (kg)
+      1   3        251.7
+      2   3        220.0
+$ touch medias_modulo.f90 && make
+gfortran -O2 -Wall -c medias_modulo.f90
+gfortran -O2 -Wall -o medias estatisticas.o medias_modulo.o

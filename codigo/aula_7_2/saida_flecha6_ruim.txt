@@ -1,0 +1,9 @@
+ordem: ruim
+M (triangulo inferior)        L
+ x                 x
+ x x               x x
+ x . x             x * x
+ x . . x           x * * x
+ x . . . x         x * * * x
+ x . . . . x       x * * * * x
+nao nulos: M 11   L 21   preenchimento 10

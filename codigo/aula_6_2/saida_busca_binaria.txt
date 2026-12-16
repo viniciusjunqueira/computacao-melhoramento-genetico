@@ -1,0 +1,14 @@
+vetor:    2   3   5   7  11  13  17  19  23  29  31  37  41  43  47  53
+  ini  1  fim 16  meio  8  v(meio) 19
+  ini  9  fim 16  meio 12  v(meio) 37
+  ini  9  fim 11  meio 10  v(meio) 29
+  ini  9  fim  9  meio  9  v(meio) 23
+achou 23 na posicao  9 com 4 comparacoes
+  ini  1  fim 16  meio  8  v(meio) 19
+  ini  9  fim 16  meio 12  v(meio) 37
+  ini  9  fim 11  meio 10  v(meio) 29
+  ini  9  fim  9  meio  9  v(meio) 23
+24: resultado  0 (nao existe) com 4 comparacoes
+                 media   pior caso
+linear:         8.50      16
+binaria:        3.38       5

@@ -1,0 +1,17 @@
+# gfortran -O2, 2026-12-15; tempos variam de maquina para maquina
+## ./binario 1000000 tempo
+registros:    1000000
+texto:       27000000 bytes (  27.0 por registro)
+binario:     16000000 bytes (  16.0 por registro)
+mesma soma de y nas 10 leituras:  T
+texto,   10 leituras:    8.261 s
+binario, 10 leituras:    1.463 s
+binario e    5.6 vezes mais rapido
+## ./binario 10000000 tempo
+registros:   10000000
+texto:      270000000 bytes (  27.0 por registro)
+binario:    160000000 bytes (  16.0 por registro)
+mesma soma de y nas 10 leituras:  T
+texto,   10 leituras:   81.324 s
+binario, 10 leituras:   12.664 s
+binario e    6.4 vezes mais rapido

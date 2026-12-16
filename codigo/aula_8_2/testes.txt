@@ -1,0 +1,5 @@
+raio_espectral.f90 | | saida_raio.txt
+pcg.f90 | | saida_pcg.txt
+pcg.f90 | sem | saida_cg.txt
+iterativos.f90 | sor 1.4 | saida_sor14.txt
+iterativos.f90 | sor 1.9 | saida_sor19.txt

@@ -1,0 +1,2 @@
+monta_fixo.f90 | | saida_monta_fixo.txt
+medias_paralelo.f90 | 1000000 | saida_medias_paralelo.txt

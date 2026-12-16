@@ -1,0 +1,21 @@
+(1,1)  h = 10  -> endereco 10  (novo)
+(1,3)  h =  1  -> endereco  1  (novo)
+(3,3)  h =  8  -> endereco  8  (novo)
+(3,5)  colisao no endereco 10 ocupado por (1,1)
+(3,5)  h = 10  -> endereco  0  (novo)
+(5,5)  h =  6  -> endereco  6  (novo)
+(5,3)  colisao no endereco 10 ocupado por (1,1)
+(5,3)  h = 10  -> endereco  0  (ja existe)
+tabela final (endereco: par)
+   0:  (3,5)
+   1:  (1,3)
+   2:  livre
+   3:  livre
+   4:  livre
+   5:  livre
+   6:  (5,5)
+   7:  livre
+   8:  (3,3)
+   9:  livre
+  10:  (1,1)
+fator de carga:  0.45

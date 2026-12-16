@@ -1,0 +1,6 @@
+$ ./custo_cholesky N   (tempos deste computador)
+     n    n^3/3      laco simples   LAPACK dpotrf
+   500   4.17E+07       0.050 s        0.007 s
+  1000   3.33E+08       0.437 s        0.006 s
+  2000   2.67E+09       3.672 s        0.023 s
+  4000   2.13E+10      64.096 s        0.370 s

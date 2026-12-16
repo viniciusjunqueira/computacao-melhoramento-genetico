@@ -1,0 +1,12 @@
+X'X e X'y:
+  h1    3.    0.    2.    1.     740.
+  h2    0.    3.    1.    2.     675.
+  M     2.    1.    3.    0.     755.
+  F     1.    2.    0.    3.     660.
+equacoes: 4   posto: 3
+solucoes:          h1        h2         M         F
+restricao F=0    228.33    215.83     27.50      0.00
+inversa gen.     124.17    111.67    131.67    104.17
+estimaveis:     h1-h2      M-F      h1+M
+restricao F=0     12.50     27.50    255.83
+inversa gen.      12.50     27.50    255.83

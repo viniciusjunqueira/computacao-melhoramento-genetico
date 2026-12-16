@@ -1,0 +1,1 @@
+teste_media.f90 | | saida_teste_media.txt

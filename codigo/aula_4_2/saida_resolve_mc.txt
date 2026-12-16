@@ -1,0 +1,6 @@
+conjunta (2 caract.):    h1        h2        M        F
+  desmama         226.25    213.75     27.50      0.00
+  ano             337.50    322.50     45.00      0.00
+cada uma sozinha:
+  desmama         226.25    213.75     27.50      0.00
+  ano             337.50    322.50     45.00      0.00

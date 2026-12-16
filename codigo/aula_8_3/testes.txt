@@ -1,0 +1,3 @@
+gs_pcg.f90 | 10000 | saida_gs_pcg_10000.txt
+iteracao_dados.f90 | coluna | saida_coluna.txt
+iteracao_dados.f90 | | saida_iteracao.txt

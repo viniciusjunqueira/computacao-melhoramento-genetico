@@ -1,0 +1,5 @@
+$ gfortran fpe.f90 && ./a.out
+media:   Infinity
+$ gfortran -ffpe-trap=zero fpe.f90 && ./a.out
+
+Program received signal SIGILL: Illegal instruction.

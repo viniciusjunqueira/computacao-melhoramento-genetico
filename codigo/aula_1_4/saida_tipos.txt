@@ -1,0 +1,9 @@
+  id pai mae      F
+   1   0   0  0.000
+   2   0   0  0.000
+   3   1   2  0.000
+   4   1   0  0.000
+   5   3   4  0.125
+   6   3   2  0.000
+filhos do touro 3: 2
+animais com os dois pais:   3  5  6

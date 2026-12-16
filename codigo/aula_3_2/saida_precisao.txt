@@ -1,0 +1,3 @@
+                         b (kg/dia)
+centro    0.:  dupla    2.740826   simples    2.740723
+centro  200.:  dupla    2.740826   simples    2.740825

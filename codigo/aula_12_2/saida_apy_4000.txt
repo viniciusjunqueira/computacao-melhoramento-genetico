@@ -1,0 +1,24 @@
+animais genotipados:   4000   SNPs:   5000   h2:  0.30   rebanhos:   40
+autovalores de G: maior    30.023   10.o    25.796   100.o  5.0505
+fracao acumulada da variancia nos primeiros k autovalores:
+   k =    10    0.069
+   k =    50    0.278
+   k =   100    0.349
+   k =   250    0.499
+   k =   500    0.656
+   k =  1000    0.828
+   k =  2000    0.961
+   k =  4000    1.000
+autovalores para explicar   90%   95%   98%   99% da variancia
+                           1386  1850  2391  2739
+inversa exata:  correlacao (valor genetico predito, verdadeiro) =  0.749
+   tempo da inversa exata:    0.692 s
+APY: nucleo   (nucleo/n)^3   correl. c/ exata   regressao   maior dif.   correl. c/ verdadeiro
+       1386        0.0416           0.9843        1.005         7.97              0.741
+   tempo da inversa APY:    0.251 s
+       1850        0.0989           0.9923        1.004         7.74              0.745
+   tempo da inversa APY:    0.252 s
+       2391        0.2136           0.9973        1.001         6.45              0.747
+   tempo da inversa APY:    0.377 s
+       2739        0.3211           0.9987        1.001         5.56              0.748
+   tempo da inversa APY:    0.420 s

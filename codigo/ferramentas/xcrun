@@ -1,0 +1,9 @@
+#!/bin/bash
+# substituto do xcrun para o ifort (x86_64/Rosetta) em Mac arm64
+SDK=/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk
+case "$*" in
+  *--show-sdk-path*)    echo "$SDK" ;;
+  *--show-sdk-version*) /usr/bin/plutil -extract Version raw "$SDK/SDKSettings.plist" 2>/dev/null || echo 14.0 ;;
+  *-find*|*--find*)     tool="${@: -1}"; echo "/Library/Developer/CommandLineTools/usr/bin/$tool" ;;
+  *)                    exec /usr/bin/xcrun "$@" ;;
+esac

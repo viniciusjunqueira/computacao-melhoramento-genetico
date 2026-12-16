@@ -1,0 +1,4 @@
+simples:     16777216.0
+dupla:       16777230.0
+inteiro:       16777230
+epsilon simples: 1.192E-07   dupla: 2.220E-16

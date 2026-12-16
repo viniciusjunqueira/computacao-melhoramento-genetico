@@ -1,0 +1,5 @@
+erro_intent.f90:9:5:
+
+    9 |     a = 2 * a
+      |     1~
+Error: Dummy argument 'a' with INTENT(IN) in variable definition context (assignment) at (1)

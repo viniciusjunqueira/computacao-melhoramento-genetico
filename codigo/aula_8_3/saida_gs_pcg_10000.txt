@@ -1,0 +1,5 @@
+equacoes:    10100  (   100 rebanhos)
+registros:     9000
+nao nulos (matriz inteira):     71670
+Gauss-Seidel:    255 rodadas   cor(a, a verdadeiro) =  0.674
+PCG:              41 rodadas   cor(a, a verdadeiro) =  0.674

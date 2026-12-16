@@ -1,0 +1,5 @@
+variancia_moderna.f90 | | saida_variancia_moderna.txt
+ola_threads.f90 | | saida_ola_threads.txt
+corrida.f90 | | saida_corrida.txt
+amdahl.f90 | | saida_amdahl.txt
+zzt.f90 | 200 500 | saida_zzt_teste.txt

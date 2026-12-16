@@ -1,0 +1,4 @@
+somar real(4):   7.00
+somar real(8):   7.00
+d com pais nao endogamicos:    0.5000
+d para tres pares de pais:    0.5000  0.4688  0.4375

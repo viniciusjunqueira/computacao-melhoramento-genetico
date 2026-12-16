@@ -1,0 +1,19 @@
+G0 =    100.00    40.00    40.00   200.00
+R0 =    300.00   150.00   150.00   600.00
+autovalores de R0:       237.8680  662.1320
+Q, linha 1:               -0.0351   -0.0248
+Q, linha 2:               -0.0508    0.0359
+D (variancias genet.):     0.3159    0.3698
+h2 canonicas d/(1+d):      0.2401    0.2700
+Q R0 Q' =   1.000000  0.000000  0.000000  1.000000
+Q G0 Q' =   0.315920  0.000000  0.000000  0.369795
+Q^-1, linha 1:           -14.2490   -9.8472
+Q^-1, linha 2:           -20.1511   13.9260
+rebanho simulado:     2000 animais,     1800 com as duas caracteristicas
+bicaracteristica direta:   95 rodadas de PCG
+canonica:   65  63 rodadas de PCG (uma analise por caracteristica)
+valores geneticos iguais (diferenca < 1E-6) nas duas analises? sim
+  animal  carac.1 direta  canonica   carac.2 direta  canonica
+    2000       1.969       1.969      -3.589      -3.589
+    1999       1.770       1.770       2.963       2.963
+    1998       2.139       2.139      12.046      12.046

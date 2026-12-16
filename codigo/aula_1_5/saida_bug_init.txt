@@ -1,0 +1,6 @@
+$ gfortran -O2 -Wall bug_init.f90
+    8 |      soma = soma + peso(i)
+Warning: 'soma' is used uninitialized [-Wuninitialized]
+$ gfortran -finit-real=snan -ffpe-trap=invalid bug_init.f90 && ./a.out
+
+Program received signal SIGILL: Illegal instruction.

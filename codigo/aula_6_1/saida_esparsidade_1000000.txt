@@ -1,0 +1,5 @@
+animais (equacoes):             1000000
+contribuicoes geradas:          4709186
+nao nulos no triangulo sup.:    3163499
+nao nulos por linha:                5.3
+fracao preenchida:               0.0005 %

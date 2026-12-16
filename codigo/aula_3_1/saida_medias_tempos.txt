@@ -1,0 +1,7 @@
+$ ./medias_paralelo 10000000 tempos
+  1 threads (laco):      0.0058 s
+  2 threads (laco):      0.0030 s
+  4 threads (laco):      0.0018 s
+  8 threads (laco):      0.0016 s
+ler o arquivo texto:      1.78 s
+registros: 10000000   rebanhos: 100   media do rebanho 1:   249.30

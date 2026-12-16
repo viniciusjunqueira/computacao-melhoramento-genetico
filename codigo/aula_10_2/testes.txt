@@ -1,0 +1,1 @@
+gibbs_diag.f90 | 2000 0.3 | saida_gibbs_diag.txt

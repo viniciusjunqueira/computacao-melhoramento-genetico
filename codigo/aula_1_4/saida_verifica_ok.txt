@@ -1,0 +1,1 @@
+pedigree.txt: 6 animais, 0 problema(s)

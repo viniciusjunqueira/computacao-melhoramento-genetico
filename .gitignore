@@ -1,0 +1,11 @@
+.DS_Store
+*.mod
+*.o
+*.exe
+a.out
+# executáveis compilados dentro das pastas das aulas (sem extensão)
+codigo/aula_*/*
+!codigo/aula_*/*.*
+!codigo/aula_*/*/
+!codigo/aula_*/Makefile
+!codigo/aula_*/*/Makefile

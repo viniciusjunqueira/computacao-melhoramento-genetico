@@ -1,0 +1,4 @@
+padroes3.f90 | | saida_padroes3.txt
+encolhimento.f90 | | saida_encolhimento.txt
+tabular.f90 | pedigree.txt | saida_tabular.txt
+tabular.f90 | pedigree7.txt | saida_tabular7.txt

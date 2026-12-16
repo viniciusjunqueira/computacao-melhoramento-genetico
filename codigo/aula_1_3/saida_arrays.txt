@@ -1,0 +1,8 @@
+registros:           6
+soma dos pesos:     1415.00
+media:               235.83
+pesos acima de 230:  3
+maior peso:          260.00  animal 3
+pesos dos machos:    250.00  260.00  245.00
+X'X:   3.0   0.0  /   0.0   3.0
+X'y:   740.0   675.0

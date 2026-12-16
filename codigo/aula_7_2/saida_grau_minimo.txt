@@ -1,0 +1,10 @@
+grau inicial de cada no:
+ h1:3 h2:3 a1:4 a2:4 a3:6 a4:4 a5:3 a6:3
+ordem natural:
+  eliminar h2 cria (a4,a6)
+  eliminar h2 cria (a5,a6)
+  eliminar a1 cria (a2,a4)
+preenchimento na ordem natural:   3
+ordem por grau minimo: h1 h2 a1 a2 a3 a4 a5 a6
+preenchimento no grau minimo:     3
+preenchimento na ordem inversa:   4

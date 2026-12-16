@@ -1,0 +1,5 @@
+# modelo.par - descreve o modelo sem mudar o programa
+DADOS           pesos.txt
+CARACTERISTICA  4            # coluna do peso
+EFEITO          2  classe    # rebanho
+EFEITO          3  classe    # sexo

@@ -1,0 +1,5 @@
+metodo_r.f90 | 2000 0.3 50 0.25 | saida_metodo_r_25.txt
+metodo_r.f90 | 2000 0.3 50 0.5 | saida_metodo_r_50.txt
+metodo_r.f90 | 2000 0.3 50 0.75 | saida_metodo_r_75.txt
+gibbs_exemplo.f90 |  | saida_gibbs_exemplo.txt
+gibbs_sim.f90 | 2000 0.3 | saida_gibbs_sim.txt

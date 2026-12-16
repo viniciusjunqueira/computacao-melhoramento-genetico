@@ -1,0 +1,9 @@
+ordem: boa
+M (triangulo inferior)        L
+ x                 x
+ . x               . x
+ . . x             . . x
+ . . . x           . . . x
+ . . . . x         . . . . x
+ x x x x x x       x x x x x x
+nao nulos: M 11   L 11   preenchimento  0

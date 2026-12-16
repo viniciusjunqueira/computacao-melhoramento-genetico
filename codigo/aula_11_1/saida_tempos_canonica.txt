@@ -1,0 +1,13 @@
+# tempos com -O2 (fora do teste automatico): ./canonica N 40 tempo
+rebanho simulado:   100000 animais,    90000 com as duas caracteristicas
+bicaracteristica direta:  104 rodadas de PCG
+canonica:   70  66 rodadas de PCG (uma analise por caracteristica)
+tempo: direta     0.800 s   canonica     0.806 s
+valores geneticos iguais (diferenca < 1E-6) nas duas analises? sim
+maior diferenca:   1.82E-08
+rebanho simulado:  1000000 animais,   900000 com as duas caracteristicas
+bicaracteristica direta:  105 rodadas de PCG
+canonica:   70  68 rodadas de PCG (uma analise por caracteristica)
+tempo: direta    12.882 s   canonica     8.864 s
+valores geneticos iguais (diferenca < 1E-6) nas duas analises? sim
+maior diferenca:   4.88E-09

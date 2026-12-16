@@ -1,0 +1,16 @@
+metodo: EM-REML + Aitken   (h2 verdadeira  0.30)
+rodada      sa2       se2      h2       logL
+    1    100.18    284.70  0.2603  -6180.9737
+    2    100.99    281.44  0.2641  -6179.2484
+  salto de Aitken na rodada    3:    101.92    279.55
+    3    101.92    279.55  0.2672  -6178.9984
+    4    102.89    279.27  0.2692  -6178.8346
+    5    103.82    278.62  0.2715  -6178.7360
+  salto de Aitken na rodada    6:    152.26    277.92
+  salto de Aitken na rodada    9:    147.93    245.70
+  salto de Aitken na rodada   12:    145.87    246.95
+  salto de Aitken na rodada   15:    145.89    247.16
+  salto de Aitken na rodada   18:    145.88    247.17
+  salto de Aitken na rodada   21:    145.88    247.17
+convergiu em    21 rodadas: sa2, se2 =   145.88   247.17   h2 = 0.371
+saltos de Aitken:    7

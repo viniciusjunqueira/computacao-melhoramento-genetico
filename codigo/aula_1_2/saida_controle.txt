@@ -1,0 +1,3 @@
+animal 1 macho, peso  250.0
+animal 2 femea, peso  230.0
+animal 3 macho, peso  260.0

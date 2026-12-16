@@ -1,0 +1,12 @@
+animais:    500   SNPs:   5000   fundadores:    50 (5 cromossomos de 1 M)
+2 soma p(1-p) =    1815.15
+                    media G   media A    correlacao
+diagonal:           0.9984    1.0059       0.846
+fora da diagonal:   -0.0020    0.0149       0.929
+regressao de G sobre A (fora da diagonal):    0.997
+pares por classe de A:   pares    media A   media G   desvio G
+  A em [ 0.00, 0.05)     114963    0.0007   -0.0160    0.0175
+  A em [ 0.05, 0.15)       5778    0.0973    0.0770    0.0642
+  A em [ 0.15, 0.35)       3116    0.2472    0.2306    0.0764
+  A em [ 0.35, 0.60)        860    0.4843    0.4701    0.0547
+  A em [ 0.60, 2.00)         33    0.6856    0.6661    0.1028

@@ -1,0 +1,6 @@
+registro.f90 | | saida_registro.txt
+medias_antigo.f | | saida_medias.txt
+medias_moderno.f90 | | saida_medias.txt
+associatividade.f90 | | saida_associatividade.txt
+regressao_lapack.f90 | | saida_regressao.txt
+exercicio_variancia.f | | saida_exercicio_variancia.txt

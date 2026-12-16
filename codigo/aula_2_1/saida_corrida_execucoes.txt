@@ -1,0 +1,18 @@
+$ ./corrida corrida   (execução 1)
+valor correto:   500000500000
+sem cuidado:     156250125000
+reduction:       500000500000   (  0.0002 s)
+atomic:          500000500000   (  0.0105 s)
+critical:        500000500000   (  0.0326 s)
+$ ./corrida corrida   (execução 2)
+valor correto:   500000500000
+sem cuidado:     31250125000
+reduction:       500000500000   (  0.0002 s)
+atomic:          500000500000   (  0.0115 s)
+critical:        500000500000   (  0.0319 s)
+$ ./corrida corrida   (execução 3)
+valor correto:   500000500000
+sem cuidado:     218750125000
+reduction:       500000500000   (  0.0002 s)
+atomic:          500000500000   (  0.0119 s)
+critical:        500000500000   (  0.0332 s)

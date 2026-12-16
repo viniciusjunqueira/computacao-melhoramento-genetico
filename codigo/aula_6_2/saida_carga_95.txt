@@ -1,0 +1,4 @@
+chaves inseridas:   950002   fator de carga final: 0.95
+tentativas por insercao (media geral):        10.33
+tentativas por insercao (ultimo 1%):         158.75
+teoria para uma insercao nessa carga:        200.50

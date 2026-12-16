@@ -1,0 +1,2 @@
+tamanho: 6
+inicio:    10  20  30

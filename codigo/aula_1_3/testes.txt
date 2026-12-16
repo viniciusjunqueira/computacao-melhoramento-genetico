@@ -1,0 +1,4 @@
+arrays.f90 | | saida_arrays.txt
+ordem_memoria.f90 | | saida_ordem_memoria.txt
+medias_modulo.f90 | | saida_medias_modulo.txt
+variancia.f90 | | saida_variancia.txt

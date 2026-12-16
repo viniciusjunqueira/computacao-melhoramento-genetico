@@ -1,0 +1,6 @@
+  capacidade -> 8
+  capacidade -> 16
+  capacidade -> 32
+  capacidade -> 64
+triplas guardadas: 33  de 36
+A-inversa * 1 =  0.6667  1.0000  0.0000  0.6667  0.0000  0.0000

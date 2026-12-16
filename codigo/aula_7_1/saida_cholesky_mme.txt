@@ -1,0 +1,4 @@
+equacoes: 8   linhas zeradas: 0
+x =
+   245.24   223.36     2.82    -1.99     3.43     0.16     4.63     0.14
+maior |M x - b|: 1.14E-13

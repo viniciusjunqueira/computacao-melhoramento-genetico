@@ -1,0 +1,3 @@
+resolve_mc.f90 | | saida_resolve_mc.txt
+ausentes.f90 | mesmo | saida_ausentes_mesmo.txt
+ausentes.f90 | idade | saida_ausentes_idade.txt

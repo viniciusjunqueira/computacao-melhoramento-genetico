@@ -1,0 +1,4 @@
+quadratica.f90 | | saida_quadratica.txt
+kronecker.f90 | | saida_kronecker.txt
+monta_mc.f90 | efeito | saida_mc_efeito.txt
+monta_mc.f90 | caract | saida_mc_caract.txt

@@ -1,0 +1,4 @@
+valor correto:   500000500000
+reduction:       500000500000
+atomic:          500000500000
+critical:        500000500000

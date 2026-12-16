@@ -1,0 +1,4 @@
+binario.f90 | 100000 | saida_binario.txt
+em_reml.f90 | | saida_em.txt
+em_reml.f90 | 1000 | saida_em1000.txt
+logvero.f90 | 2000 0.3 | saida_logvero.txt

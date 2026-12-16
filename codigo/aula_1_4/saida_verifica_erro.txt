@@ -1,0 +1,4 @@
+animal 5: pai 3 so aparece na linha 4
+animal 5: mae 4 so aparece na linha 5
+animal 6: mae 8 nao esta no arquivo
+pedigree_fora_ordem.txt: 6 animais, 3 problema(s)

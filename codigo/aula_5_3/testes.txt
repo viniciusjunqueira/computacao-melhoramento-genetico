@@ -1,0 +1,4 @@
+modelo_animal.f90 | 3 pedigree.txt | saida_modelo_animal.txt
+modelo_animal.f90 | 1.5 pedigree.txt | saida_alfa15.txt
+modelo_animal.f90 | 3 pedigree7.txt | saida_animal7.txt
+contrib_g0.f90 | | saida_contrib_g0.txt

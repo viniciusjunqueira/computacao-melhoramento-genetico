@@ -1,0 +1,8 @@
+colunas.f90 | 3 5 | saida_colunas_3_5.txt
+colunas.f90 | 2 4 | saida_colunas_2_4.txt
+tipos.f90 | | saida_tipos.txt
+genericos.f90 | | saida_genericos.txt
+esparsa.f90 | | saida_esparsa.txt
+dobrar.f90 | | saida_dobrar.txt
+verifica_pedigree.f90 | pedigree.txt | saida_verifica_ok.txt
+verifica_pedigree.f90 | pedigree_fora_ordem.txt | saida_verifica_erro.txt

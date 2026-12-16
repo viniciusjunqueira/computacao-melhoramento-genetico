@@ -1,0 +1,4 @@
+registros:     100000
+texto:        2700000 bytes (  27.0 por registro)
+binario:      1600000 bytes (  16.0 por registro)
+mesma soma de y nas 10 leituras:  T

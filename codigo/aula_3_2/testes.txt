@@ -1,0 +1,5 @@
+monta_modelo.f90 | ano | saida_ano.txt
+monta_modelo.f90 | cov | saida_cov.txt
+monta_modelo.f90 | cov_c | saida_cov_c.txt
+monta_modelo.f90 | aninhada | saida_aninhada.txt
+precisao.f90 | | saida_precisao.txt

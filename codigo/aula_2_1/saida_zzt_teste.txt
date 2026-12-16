@@ -1,0 +1,3 @@
+G = Z Z' com 200 animais e 500 SNPs
+traco(G):       66717.0000
+soma(G):        71859.0000

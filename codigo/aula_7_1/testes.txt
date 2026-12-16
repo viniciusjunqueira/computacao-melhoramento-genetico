@@ -1,0 +1,4 @@
+gauss.f90 | | saida_gauss.txt
+cholesky.f90 | exemplo | saida_cholesky_exemplo.txt
+cholesky.f90 | mme | saida_cholesky_mme.txt
+cholesky.f90 | posto | saida_cholesky_posto.txt

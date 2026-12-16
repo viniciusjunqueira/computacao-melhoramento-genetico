@@ -1,0 +1,3 @@
+reml_sim.f90 | 2000 0.3 ai | saida_ai_2000.txt
+reml_sim.f90 | 300 0.3 em | saida_em_300.txt
+reml_sim.f90 | 300 0.3 ai | saida_ai_300.txt

@@ -1,0 +1,5 @@
+iterativos.f90 | jacobi | saida_jacobi.txt
+iterativos.f90 | gs | saida_gs.txt
+iterativos.f90 | sor 1.2 | saida_sor12.txt
+iterativos.f90 | jacobi historico | saida_hist_jacobi.txt
+iterativos.f90 | gs historico | saida_hist_gs.txt

@@ -1,0 +1,2 @@
+estabilidade_q.f90 |  | saida_estabilidade_q.txt
+ssgblup.f90 |  | saida_ssgblup.txt

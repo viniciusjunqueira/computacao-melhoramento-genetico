@@ -1,0 +1,18 @@
+animais:    2000   h2 verdadeira:  0.30   amostras:  10 (50% dos registros)
+curva r(h2) na amostra 1:
+   h2 = 0.20   r =  1.0710
+   h2 = 0.30   r =  1.0171
+   h2 = 0.40   r =  0.9830
+   h2 = 0.50   r =  0.9581
+amostra   h2 com r = 1
+    1       0.345
+    2       0.410
+    3       0.380
+    4       0.380
+    5       0.315
+    6       0.589
+    7       0.351
+    8       0.350
+    9       0.385
+   10       0.335
+Metodo R: media h2 =  0.384   desvio entre amostras =  0.077

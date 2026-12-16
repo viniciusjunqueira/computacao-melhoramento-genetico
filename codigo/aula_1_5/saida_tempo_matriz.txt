@@ -1,0 +1,8 @@
+$ gfortran -O0 tempo_matriz.f90 -llapack -lblas
+lacos:    11.341 s   soma(C) =  249910074.50
+matmul:    0.158 s   soma(C) =  249910074.50
+dgemm:     0.025 s   soma(C) =  249910074.50
+$ gfortran -O3 tempo_matriz.f90 -llapack -lblas
+lacos:     0.416 s   soma(C) =  249835410.23
+matmul:    0.160 s   soma(C) =  249835410.23
+dgemm:     0.024 s   soma(C) =  249835410.23

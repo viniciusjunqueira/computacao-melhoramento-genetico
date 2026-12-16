@@ -1,0 +1,5 @@
+diagonal:    3.00   3.00   6.50   7.00  10.00   6.50   7.00   7.00
+convergiu em   8 rodadas
+linhas lidas dos arquivos:   96 (registros + pedigree, todas as rodadas)
+solucao:
+  245.24  223.36    2.82   -1.99    3.43    0.16    4.63    0.14

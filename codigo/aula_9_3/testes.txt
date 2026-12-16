@@ -1,0 +1,5 @@
+em_acelerado.f90 | 300 0.3 aitken | saida_aitken_300.txt
+em_acelerado.f90 | 2000 0.3 aitken | saida_aitken_2000.txt
+metodo_r.f90 | 300 0.3 | saida_metodo_r_300.txt
+metodo_r.f90 | 2000 0.3 | saida_metodo_r_2000.txt
+metodo_r.f90 | 2000 0.3 50 | saida_metodo_r_2000_50.txt

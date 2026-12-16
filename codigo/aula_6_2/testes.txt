@@ -1,0 +1,8 @@
+busca_binaria.f90 | | saida_busca_binaria.txt
+hash_exemplo.f90 | | saida_hash_exemplo.txt
+hash_mme.f90 | ainv | saida_hash_ainv.txt
+hash_mme.f90 | mme | saida_hash_mme.txt
+fator_carga.f90 | 0.5 | saida_carga_50.txt
+fator_carga.f90 | 0.7 | saida_carga_70.txt
+fator_carga.f90 | 0.8 | saida_carga_80.txt
+fator_carga.f90 | 0.95 | saida_carga_95.txt
